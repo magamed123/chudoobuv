@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <PackageId>chudoobuv-archive</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>magamed123</Authors>
+    <Description>Archive of the ChudoObuv WPF project (zip inside content folder).</Description>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <NoWarn>NU5128;NU5039</NoWarn>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="ChudoObuv.zip" Pack="true" PackagePath="content\" />
+  </ItemGroup>
+</Project>
